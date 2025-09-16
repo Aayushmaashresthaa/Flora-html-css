@@ -1,0 +1,269 @@
+:root {
+    --primary-dark: #062940;
+    --primary-mid: #305c5f;
+    --primary-light: #d9f0b4;
+    --secondary-dark: #024950;
+    --secondary-light: #33c160;
+    --text-head: #2f2d28;
+    --text-body: #47443c;
+    --main-bg: #f0f4f5;
+  }
+
+  * {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "Comfortaa", serif;
+  }
+
+  .navbar {
+    background-color: var(--primary-mid);
+    height: 65px;
+    width: 100%;
+    padding: 15px;
+    position: fixed;
+  }
+
+  .logo a {
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    padding: 0 20px;
+    cursor: pointer;
+  }
+
+  .logo {
+    padding-left: 50px;
+  }
+
+  .navigation ul {
+    float: right;
+    margin-right: 20px;
+  }
+
+
+  .navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  li {
+    list-style: none;
+    display: inline-block;
+  }
+
+  li a {
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    margin-right: 25px;
+  }
+
+  i {
+    color: white;
+    padding: 10px;
+    margin-right: 10px;
+  }
+
+  #cart-icon {
+    transform: scaleX(-1);
+    display: inline-block;
+  }
+
+  .about .about-txt{
+    padding-top: 80px;
+    padding-left: 80px;
+  }
+
+  table{
+    margin-left: 80px;
+    margin-right: 80px;
+    margin-top: 20px;
+    height: 700px;
+    border-collapse: collapse;
+  }
+
+  th, td{
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+  }
+
+  th{
+    white-space: nowrap;
+  }
+
+  .next a{
+    color: var(--text-body);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    margin: 20px;
+  }
+
+  .footer{
+    background-color: var(--primary-dark);
+    padding: 100px;
+  }
+
+  .footer .shop{
+    color: var(--secondary-light);
+    font-weight: normal;
+  }
+
+  .txt1,.txt2 ,.txt3{
+    color: var(--primary-light);
+    font-weight: normal;
+  }
+
+  .contact, .address, .work, li{
+    color: white;
+    font-size: 12px;
+    
+  }
+
+
+  
+
+/* ####footer section */
+
+.footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    background-color: var(--primary-dark);
+    color: white;
+    flex-wrap: wrap;
+    text-align: center;
+    padding: 100px;
+}
+
+.footer-section {
+    margin: 10px;
+}
+
+.shop-name {
+    color: #4caf50;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.icons a {
+    margin: 0 5px;
+}
+
+.icons img {
+    width: 30px;
+    height: 30px;
+    filter: brightness(0) invert(1);
+}
+
+h3 {
+    color: var(--primary-light);
+}
+
+p {
+    margin: 5px 0;
+}
+
+/* ##### */
+
+.nav-menu {
+    list-style: none;
+}
+
+.nav-menu li {
+    margin: 0 15px;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.hamburger {
+    display: none;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+}
+
+/* Hidden checkbox for controlling the menu */
+#menu-toggle {
+    display: none;
+}
+
+
+@media screen and (max-width: 768px) {
+    .hamburger {
+        display: block;
+    }
+
+    .nav-menu {
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background: var(--primary-mid);
+        display: none;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-menu li {
+        margin: 15px 0;
+    }
+
+    /* Show menu when checkbox is checked */
+    #menu-toggle:checked ~ .nav-menu {
+        display: flex;
+    }
+}
+
+
+  
+  /* Responsive Table */
+  @media screen and (max-width: 768px) {
+    table {
+        flex-direction: column;
+        text-align: center;
+    }
+  
+    thead {
+      display: none; /* Hide table headers */
+    }
+  
+    tbody tr {
+      display: block;
+      border-bottom: 1px solid #ddd;
+      margin-bottom: 10px;
+      padding: 10px;
+    }
+  
+    tbody td {
+      display: block;
+      text-align: left;
+      padding: 8px;
+      font-size: 16px;
+    }
+  
+    tbody td::before {
+      font-weight: bold;
+      display: inline-block;
+    }
+  
+    tbody tr td:first-child {
+      font-weight: bold;
+    }
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+  }
+
+  
